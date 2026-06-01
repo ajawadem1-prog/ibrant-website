@@ -1,0 +1,6 @@
+{
+  "name": "Amina Bonda",
+  "description": "Modern bilingual (Amharic & English) e-commerce app for Amina Bonda clothes, shoes, bags & fashion accessories imported from Moyale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
